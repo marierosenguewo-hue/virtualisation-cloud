@@ -1,2 +1,5 @@
 **/.terraform*
 **/student.json
+.env
+.kube/
+kubeconfig*
